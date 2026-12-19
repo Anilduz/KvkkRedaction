@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>KvkkRedaction.Extensions.AI</PackageId>
+    <Description>Microsoft.Extensions.AI chat client middleware that masks Turkish personal data (TCKN, VKN, IBAN, phone, e-mail, plate) in prompts before they reach an LLM, and can restore the placeholders in responses.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KvkkRedaction\KvkkRedaction.csproj" />
+    <PackageReference Include="Microsoft.Extensions.AI" />
+  </ItemGroup>
+
+</Project>

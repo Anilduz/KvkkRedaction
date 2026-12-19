@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/KvkkRedaction/KvkkRedaction.csproj" />
+    <Project Path="src/KvkkRedaction.Extensions.AI/KvkkRedaction.Extensions.AI.csproj" />
   </Folder>
 </Solution>
