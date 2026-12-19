@@ -1,0 +1,17 @@
+### Log a fake customer generated on the server
+GET http://localhost:5080/demo
+
+### Log a customer you send. All values below are fake; the TCKN fails the checksum on purpose
+### and is still masked because the property is classified with [Tckn].
+POST http://localhost:5080/customers
+Content-Type: application/json
+
+{
+  "id": 1,
+  "fullName": "Deneme Kullanıcı",
+  "nationalId": "12345678901",
+  "phone": "0532 000 00 34",
+  "email": "deneme.kullanici@example.com",
+  "plate": "34 ABC 123",
+  "city": "İstanbul"
+}
