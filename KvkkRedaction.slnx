@@ -3,4 +3,7 @@
     <Project Path="src/KvkkRedaction/KvkkRedaction.csproj" />
     <Project Path="src/KvkkRedaction.Extensions.AI/KvkkRedaction.Extensions.AI.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KvkkRedaction.Tests/KvkkRedaction.Tests.csproj" />
+  </Folder>
 </Solution>
