@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>KvkkRedaction</PackageId>
+    <Description>Turkish personal data (KVKK) classification, validation and redaction for .NET: TCKN, VKN, TR IBAN, phone, e-mail and plate validators, masking/erasing/HMAC redactors for Microsoft.Extensions.Compliance, and a free-text PII scanner for logs and LLM prompts.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Compliance.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Compliance.Redaction" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="KvkkRedaction.Tests" />
+  </ItemGroup>
+
+</Project>
